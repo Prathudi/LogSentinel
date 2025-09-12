@@ -62,8 +62,11 @@ uvicorn server:app --reload
 Once running, the API will be available at:
 
 Main endpoint: http://127.0.0.1:8000/
+
 Swagger UI (interactive docs): http://127.0.0.1:8000/docs
+
 ReDoc alternative: http://127.0.0.1:8000/redoc
+
 
 ** Usage **
 
