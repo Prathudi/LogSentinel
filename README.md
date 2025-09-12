@@ -1,1 +1,1 @@
-# LogSentinel - A Hybrid Log Classification System
+# LogSentinel - A Hybrid Log Classification System 
